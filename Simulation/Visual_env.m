@@ -373,7 +373,7 @@ end
 %% Setting up simulation environment
 function init_robot_sim(pick_trvec, drop_trvec, obstacle_trvec)
     global Px100 USE_OBSTACLE;
-    Px100.robot_model = importrobot('px100.urdf'); % Path to the URDF file
+    Px100.robot_model = importrobot('../PincherX100/px100.urdf'); % Path to the URDF file
     Px100.robot_model.DataFormat = 'row';
     Px100.homeConfig = homeConfiguration(Px100.robot_model);
     Px100.currentConfig = Px100.homeConfig;

@@ -20,7 +20,7 @@ end
 global Px100;
 
 % Defining the robot
-robotURDF = "px100.urdf";
+robotURDF = "../PincherX100/px100.urdf";
 Px100.robot_model = importrobot(robotURDF);
 
 Px100.config = homeConfiguration(Px100.robot_model);
