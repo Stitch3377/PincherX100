@@ -37,7 +37,7 @@ This project demonstrates a complete robotic manipulation pipeline that:
   - Computer Vision Toolbox
   - Image Processing Toolbox
 - Dynamixel SDK for MATLAB
-- Robot URDF file: `px100.urdf` - can be found in `PincherX100` folder
+- Robot URDF file: `px100.urdf` - can be found in `Pincherx100` folder
 
 ## Installation
 
